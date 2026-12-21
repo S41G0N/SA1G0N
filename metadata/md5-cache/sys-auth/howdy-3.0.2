@@ -1,0 +1,16 @@
+BDEPEND=python_single_target_python3_12? ( dev-lang/python:3.12 ) python_single_target_python3_13? ( dev-lang/python:3.13 ) python_single_target_python3_14? ( dev-lang/python:3.14 ) sys-devel/gettext virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+DEFINED_PHASES=compile configure install postinst setup test unpack
+DEPEND=dev-libs/inih dev-libs/libevdev sys-libs/pam
+DESCRIPTION=Windows Hello style facial authentication for Linux
+EAPI=8
+HOMEPAGE=https://github.com/boltgolt/howdy
+INHERIT=meson pam python-single-r1
+IUSE=python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS=~amd64 ~arm64
+LICENSE=MIT CC0-1.0
+RDEPEND=dev-libs/inih dev-libs/libevdev sys-libs/pam python_single_target_python3_12? ( dev-lang/python:3.12 ) python_single_target_python3_13? ( dev-lang/python:3.13 ) python_single_target_python3_14? ( dev-lang/python:3.14 ) python_single_target_python3_12? ( dev-python/numpy[python_targets_python3_12(-)] media-libs/opencv[python,python_targets_python3_12(-)] sci-libs/dlib[python,python_targets_python3_12(-)] ) python_single_target_python3_13? ( dev-python/numpy[python_targets_python3_13(-)] media-libs/opencv[python,python_targets_python3_13(-)] sci-libs/dlib[python,python_targets_python3_13(-)] ) python_single_target_python3_14? ( dev-python/numpy[python_targets_python3_14(-)] media-libs/opencv[python,python_targets_python3_14(-)] sci-libs/dlib[python,python_targets_python3_14(-)] )
+REQUIRED_USE=^^ ( python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 )
+SLOT=0
+SRC_URI=https://github.com/boltgolt/howdy/archive/refs/tags/v3.0.2.tar.gz -> howdy-3.0.2.tar.gz https://github.com/davisking/dlib-models/raw/fd81b6308a6a73d4ce08859eb2f4b628a21e27a2/dlib_face_recognition_resnet_model_v1.dat.bz2 https://github.com/davisking/dlib-models/raw/fd81b6308a6a73d4ce08859eb2f4b628a21e27a2/mmod_human_face_detector.dat.bz2 https://github.com/davisking/dlib-models/raw/fd81b6308a6a73d4ce08859eb2f4b628a21e27a2/shape_predictor_5_face_landmarks.dat.bz2
+_eclasses_=toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	flag-o-matic	fd3558f73f6503093adee69adf41020d	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	ninja-utils	d063ea1900a793f93eb095010d6d9156	eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	python-utils-r1	cbe123a11188819ffec431de2c5f2d5a	sysroot	4c36abaf94ebd3ab32f8abea9a444121	rust-toolchain	76468983281b0a7fc167ca224f84ecfd	meson	f990f5a3b7a6d0e70ea5571a03a763dd	pam	b56d0c9c20fc5b553f13c8ae165a10a5	python-single-r1	47d8ac9be330c9366112b78fd4f8ce57
+_md5_=ad8f5c36820a021d9d72f5c1408ebced
