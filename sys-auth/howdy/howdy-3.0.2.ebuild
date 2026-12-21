@@ -34,8 +34,8 @@ RDEPEND="
 	${PYTHON_DEPS}
 	$(python_gen_cond_dep '
 		dev-python/numpy[${PYTHON_USEDEP}]
-		media-libs/opencv[python,${PYTHON_USEDEP}]
-		sci-libs/dlib[python,${PYTHON_USEDEP}]
+		media-libs/opencv[python,v4l,${PYTHON_USEDEP}]
+		sci-libs/dlib[python,png,${PYTHON_USEDEP}]
 	')
 "
 BDEPEND="
